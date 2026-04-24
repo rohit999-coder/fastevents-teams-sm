@@ -1,0 +1,5 @@
+{
+  "name": "FastEventTeams - Singing Judgment System",
+  "description": "A singing judgment system with Supabase integration for real-time profile and admin data management.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
